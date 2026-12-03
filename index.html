@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="stand">Hestia – Dein Haushaltsplaner · Stand: November 2026</p>
+  <p class="stand">Hestia – Dein Haushaltsplaner · Stand: Dezember 2026</p>
 
   <h2>Verantwortlich</h2>
   <address>
@@ -31,27 +31,34 @@
   </address>
 
   <h2>Kurz gesagt</h2>
-  <p>Hestia erhebt keine personenbezogenen Daten beim Anbieter. Es gibt keinen eigenen Server, keine Werbung, kein Tracking und keine Analyse-Werkzeuge.</p>
+  <p>Keine Werbung, kein Tracking, keine Analyse-Werkzeuge, kein Konto mit Name oder E-Mail. Damit mehrere Personen einen Haushalt gemeinsam nutzen können, werden die Inhalte deines Haushalts bei Google Firebase (Cloud Firestore) auf Servern in der EU gespeichert.</p>
 
   <h2>Welche Daten verarbeitet die App?</h2>
   <ul>
-    <li>Inhalte, die du selbst eingibst: Haushaltsname, Namen und Emojis der Personen, Aufgaben, Einkaufsliste, Erledigt-Verlauf.</li>
-    <li>Diese Daten werden auf deinem Gerät gespeichert und – wenn du bei iCloud angemeldet bist – in deinem privaten iCloud-Speicher (Apple CloudKit) synchronisiert.</li>
-    <li>Teilst du einen Haushalt, sehen die eingeladenen Personen dessen Inhalte. Die Freigabe läuft über Apples iCloud-Freigabe und kann jederzeit beendet werden.</li>
-    <li>Der Anbieter von Hestia hat keinen Zugriff auf diese Daten.</li>
+    <li><strong>Inhalte, die du eingibst:</strong> Haushaltsname, Namen und Emojis der Personen, Aufgaben, Einkaufsliste, Erledigt-Verlauf. Sie liegen auf deinem Gerät und in Cloud Firestore.</li>
+    <li><strong>Anonyme Gerätekennung:</strong> Beim ersten Start meldet sich die App anonym bei Firebase Authentication an. Dabei entsteht eine zufällige Kennung ohne Name, E-Mail oder Telefonnummer. Sie legt fest, welche Haushalte dein Gerät sehen darf.</li>
+    <li><strong>Einladungscodes:</strong> 8-stellige Codes, 7 Tage gültig, jederzeit widerrufbar.</li>
+    <li><strong>Technische Verbindungsdaten:</strong> Beim Abgleich verarbeitet Google technisch notwendige Daten wie die IP-Adresse.</li>
+  </ul>
+
+  <h2>Zweck und Rechtsgrundlage</h2>
+  <p>Speichern und Abgleichen deiner Haushaltsdaten zwischen den Geräten deines Haushalts, also die Bereitstellung der App (Art. 6 Abs. 1 lit. b DSGVO).</p>
+
+  <h2>Wer sieht die Daten?</h2>
+  <ul>
+    <li>Alle Geräte, die mit einem Code deinem Haushalt beigetreten sind. Über „Andere Geräte entfernen“ kannst du den Zugang jederzeit beenden.</li>
+    <li><strong>Google</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) als Auftragsverarbeiter nach den Firebase-Datenverarbeitungsbedingungen. Speicherort: EU (Region Frankfurt, europe-west3). Eine Übermittlung an Google LLC in den USA ist nicht ausgeschlossen; sie stützt sich auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Datenschutzhinweise von Google: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+    <li>Der Anbieter von Hestia sieht deine Inhalte nicht im Alltag und wertet sie nicht aus. Technisch hat er als Inhaber des Firebase-Projekts Zugriff auf die Datenbank.</li>
   </ul>
 
   <h2>Mitteilungen</h2>
-  <p>Erinnerungen werden lokal auf dem Gerät geplant. Dafür werden keine Daten an den Anbieter übertragen.</p>
+  <p>Erinnerungen werden lokal auf dem Gerät geplant. Dafür werden keine Daten übertragen.</p>
 
-  <h2>Apple iCloud</h2>
-  <p>Für die Speicherung in iCloud gilt die Datenschutzrichtlinie von Apple: <a href="https://www.apple.com/de/legal/privacy/">apple.com/de/legal/privacy</a></p>
-
-  <h2>Löschen</h2>
-  <p>Du kannst Personen, Aufgaben, Einträge und ganze Haushalte in der App löschen. Beim Löschen der App werden die lokalen Daten entfernt; iCloud-Daten lassen sich zusätzlich in den iPhone-Einstellungen unter <em>Apple-Account → iCloud → Speicher verwalten</em> löschen.</p>
+  <h2>Speicherdauer und Löschen</h2>
+  <p>Daten bleiben gespeichert, bis du sie löschst. In der App kannst du Personen, Aufgaben, Einträge und ganze Haushalte löschen. Unter Haushalt → „Alle meine Daten löschen“ verlässt du alle Haushalte; Haushalte, in denen nur du bist, werden gelöscht, und die anonyme Kennung wird entfernt. Beim Löschen der App verschwinden die Daten auf dem Gerät; Haushalte, die du mit anderen teilst, bleiben für diese erhalten.</p>
 
   <h2>Deine Rechte</h2>
-  <p>Du hast die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch nach DSGVO sowie ein Beschwerderecht bei einer Aufsichtsbehörde. Da der Anbieter keine Daten von dir speichert, kannst du diese Rechte unmittelbar in der App bzw. bei Apple ausüben. Für Fragen erreichst du den Verantwortlichen unter der oben genannten E-Mail-Adresse.</p>
+  <p>Du hast die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch nach DSGVO sowie ein Beschwerderecht bei einer Aufsichtsbehörde. Wende dich dafür an die oben genannte E-Mail-Adresse. Weil es kein Konto mit Namen gibt, kann ein Auskunftsersuchen nur mit dem Haushaltsnamen und dem Einladungscode zugeordnet werden.</p>
 </main>
 </body>
 </html>
